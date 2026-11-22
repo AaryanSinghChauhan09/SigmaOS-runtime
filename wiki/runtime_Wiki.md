@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-runtime Component Wiki
+# SigmaOS-runtime Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-runtime provides Runtime component for SigmaOS for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-runtime provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-runtime Abstraction
-- Fail-Fast on SigmaOS-runtime Initialization Errors
-- Deterministic SigmaOS-runtime Setup
-- Clear Abstraction Over SigmaOS-runtime APIs
-- Composition over Inheritance for SigmaOS-runtime extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-runtime Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-runtime Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-runtime Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-runtime APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-runtime extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-runtime follows a SigmaOS-runtime pattern:
+SigmaOS-runtime follows a SigmaOS-runtime pattern:
 - **SigmaOS-runtime Core**: Provides SigmaOS-runtime support, SigmaOS-runtime management, and SigmaOS-runtime tracking
 - **Management**: Supports SigmaOS-runtime management, SigmaOS-runtime configuration, and SigmaOS-runtime lifecycle
 - **Tracking**: Supports SigmaOS-runtime status, SigmaOS-runtime tracking, and SigmaOS-runtime lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-runtime follows a SigmaOS-runtime pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-runtime by given configuration
--  - Register a SigmaOS-runtime by given name
--  - Get SigmaOS-runtime status and SigmaOS-runtime availability
--  - Track SigmaOS-runtime management and SigmaOS-runtime tracking
+- Manage a SigmaOS-runtime by given configuration
+- Register a SigmaOS-runtime by given name
+- Get SigmaOS-runtime status and SigmaOS-runtime availability
+- Track SigmaOS-runtime management and SigmaOS-runtime tracking
 - Error types for SigmaOS-runtime failure scenarios or unsupported SigmaOS-runtime types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-runtime init, SigmaOS-runtime management)
 3. **Assert**: Verify the expected SigmaOS-runtime results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-runtime initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-runtime failure scenarios
 - Unit tests provided for SigmaOS-runtime management and configuration
