@@ -29,6 +29,9 @@ Inspired by: glibc
 - Study the named open-source counterpart(s) for interface,
   edge-case, and packaging conventions; adopt what fits SigmaOS
   identity and record deliberate divergences in the wiki.
+- GNOME/GTK counterpart: follow HIG conventions —
+  libadwaita widgets, GSettings schemas (`org.gnome.*`),
+  flatpak portals, and `.desktop`/AppStream metadata.
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
