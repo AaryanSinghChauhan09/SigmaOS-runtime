@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~537 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 4
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (2026-12-08)
 - **Working tree:** clean
 
 ## Connection status
@@ -25,13 +25,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## AI agent rules for future development
 
-Inspired by: glibc
-- Study the named open-source counterpart(s) for interface,
-  edge-case, and packaging conventions; adopt what fits SigmaOS
-  identity and record deliberate divergences in the wiki.
-- GNOME/GTK counterpart: follow HIG conventions —
-  libadwaita widgets, GSettings schemas (`org.gnome.*`),
-  flatpak portals, and `.desktop`/AppStream metadata.
+SigmaOS engineering baseline: SigmaOS engineering conventions.
+
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
