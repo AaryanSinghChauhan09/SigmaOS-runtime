@@ -1,6 +1,6 @@
 ---
 name: sigmaos-runtime-maintenance
-description: Maintain SigmaOS-runtime (system): Runtime component for SigmaOS
+description: "Maintain SigmaOS-runtime (system): Runtime component for SigmaOS"
 ---
 
 # SigmaOS-runtime Maintenance & Parity Skill
