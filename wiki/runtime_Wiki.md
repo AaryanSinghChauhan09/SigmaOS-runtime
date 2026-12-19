@@ -1,47 +1,33 @@
 # SigmaOS-runtime Component Wiki
 
-## Overview
-SigmaOS-runtime provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+Runtime component for SigmaOS
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-runtime Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-runtime Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-runtime Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-runtime APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-runtime extensions**: Use composition patterns for extensions
+## Component contract
 
-## Architecture
-SigmaOS-runtime follows a SigmaOS-runtime pattern:
-- **SigmaOS-runtime Core**: Provides SigmaOS-runtime support, SigmaOS-runtime management, and SigmaOS-runtime tracking
-- **Management**: Supports SigmaOS-runtime management, SigmaOS-runtime configuration, and SigmaOS-runtime lifecycle
-- **Tracking**: Supports SigmaOS-runtime status, SigmaOS-runtime tracking, and SigmaOS-runtime lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-runtime configurations or unsupported SigmaOS-runtime types
+- **Provides:** component
+- **Depends on:** SigmaOS-system
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-runtime by given configuration
-- Register a SigmaOS-runtime by given name
-- Get SigmaOS-runtime status and SigmaOS-runtime availability
-- Track SigmaOS-runtime management and SigmaOS-runtime tracking
-- Error types for SigmaOS-runtime failure scenarios or unsupported SigmaOS-runtime types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-runtime configuration
-2. **Act**: Execute the code under test (SigmaOS-runtime init, SigmaOS-runtime management)
-3. **Assert**: Verify the expected SigmaOS-runtime results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-runtime initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-runtime failure scenarios
-- Unit tests provided for SigmaOS-runtime management and configuration
-- Integration tests for full SigmaOS-runtime system with actual SigmaOS-runtime integration
+## Development & verification
 
-## TODO
-- Add support for additional SigmaOS-runtime types
-- Expand SigmaOS-runtime capabilities (SigmaOS-runtime features, SigmaOS-runtime configurations, SigmaOS-runtime tracking)
-- Add lifecycle features (SigmaOS-runtime tracking, SigmaOS-runtime lifecycle, SigmaOS-runtime propagation)
-- Create integration tests with actual SigmaOS-runtime systems and SigmaOS-runtime integration
-- Implement SigmaOS-runtime persistence and SigmaOS-runtime state management
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-runtime-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
