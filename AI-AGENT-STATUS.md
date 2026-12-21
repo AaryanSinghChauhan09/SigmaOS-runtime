@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-runtime
-- **Description:** Runtime component for SigmaOS
+- **Description:** SigmaOS runtime services and component lifecycle model
 - **Implementation:** Rust — 3 source file(s), ~553 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 4
-- **Last commit:** docs: refresh STATUS.md what's-next + skill maturity + generated snapshots (2026-12-21)
+- **Last commit:** docs: sync skills/ mirror + STATUS.md status fields from registry (2026-12-21)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status

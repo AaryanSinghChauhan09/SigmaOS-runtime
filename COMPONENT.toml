@@ -3,7 +3,7 @@ name = "SigmaOS-runtime"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Runtime component for SigmaOS"
+description = "SigmaOS runtime services and component lifecycle model"
 upstream = []
 
 [contract]
