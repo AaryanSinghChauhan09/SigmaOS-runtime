@@ -1,6 +1,6 @@
 # SigmaOS-runtime Component Wiki
 
-Runtime component for SigmaOS
+SigmaOS runtime services and component lifecycle model
 
 ## Component contract
 
