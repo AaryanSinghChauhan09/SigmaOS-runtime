@@ -7,7 +7,7 @@ description = "SigmaOS runtime services and component lifecycle model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-runtime"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
