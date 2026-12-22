@@ -3,7 +3,7 @@ name = "sigmaos_runtime"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS runtime component SigmaOS-native component"
+description = "SigmaOS runtime services and component lifecycle model"
 
 [lib]
 name = "sigmaos_runtime"
