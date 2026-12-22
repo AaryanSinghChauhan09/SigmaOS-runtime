@@ -1,6 +1,6 @@
 # SigmaOS-runtime
 
-- **Description:** Runtime component for SigmaOS
+- **Description:** SigmaOS runtime services and component lifecycle model
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~542 non-empty LOC
 - **Tests:** `tests/` present

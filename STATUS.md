@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Runtime component for SigmaOS
+- **Description:** SigmaOS runtime services and component lifecycle model
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-runtime` · Version `0.1.0` · Kind `common_lib` · Category `Developer Tools`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
