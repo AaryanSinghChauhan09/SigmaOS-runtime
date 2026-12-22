@@ -4,7 +4,7 @@ SigmaOS runtime services and component lifecycle model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-runtime`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
