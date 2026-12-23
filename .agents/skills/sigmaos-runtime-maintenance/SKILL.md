@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-runtime` code, tests, manifests, or d
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-runtime" |
 | **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
