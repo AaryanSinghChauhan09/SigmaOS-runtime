@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "SigmaOS runtime services and component lifecycle model"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
